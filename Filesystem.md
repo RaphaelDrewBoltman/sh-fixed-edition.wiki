@@ -37,7 +37,7 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
 </table>
 
 <h3>|| Stage Object Fixes</h3>
-Examples: Grand Metropolis/Power Plant Energy Pipe Glass, Bullet Station Rail Change Switches and Boards.
+Examples: Grand Metropolis/Power Plant Energy Pipe, Bullet Station Rail Change Switches and Boards.
 
 <div align="center"></div>
 <table>
@@ -138,12 +138,15 @@ Brings the model from GC, whereas the PC port contained broken vertices of her e
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/2fe4e4df-dcd2-4b64-8c76-ee385d17a371" /></td>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/f9797ce9-7719-484d-b723-6e4cb56909dd" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td colspan="2" align="center"><i>(Front-face Culling view, to show the said broken vertices)</i></td>
+  </tr>
+  <tr>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/5b98fb78-de3b-414e-ac50-7c8b1b10c75d" /></td>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/22cba630-b0ea-4a25-b64b-dd86934e491c" /></td>
   </tr>
 </table>
 
@@ -157,8 +160,8 @@ Brings the model from GC, as his PC model had his eyes outside of his head, cons
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/9f3bfdaf-01bb-407f-ab4a-4578e8f42db7" /></td>
+    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/1c8e56cb-75bb-412e-b583-d78a7ed0a5ea" /></td>
   </tr>
 </table>
 
