@@ -42,8 +42,8 @@ Shadow's tornado effect is single-sided, caused by an incorrect culling material
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/d939d980-a6a8-49d2-ad3f-d73ddea99cef" /></td>
-    <td><img width="570" height="320" src="https://github.com/user-attachments/assets/d70e06f4-bb70-4f65-a5d4-46108c9e6976" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d939d980-a6a8-49d2-ad3f-d73ddea99cef" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/d70e06f4-bb70-4f65-a5d4-46108c9e6976" /></td>
   </tr>
 </table>
 
@@ -57,8 +57,8 @@ Flickering animation present in GC/XB ports that is missing on PC.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/4fc118c2-d3d7-461a-bbcf-be33d5af2700" /></td>
-    <td><img width="570" height="320" src="https://github.com/user-attachments/assets/4c3e1e2d-31f9-47a5-816a-1f6d0a4c1aea" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4fc118c2-d3d7-461a-bbcf-be33d5af2700" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/4c3e1e2d-31f9-47a5-816a-1f6d0a4c1aea" /></td>
   </tr>
 </table>
 
@@ -72,8 +72,8 @@ Leadership Crown Texture is missing from the 2P Bobsled Race HUD.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/dc7693fc-5dfe-4c9a-90d4-47856a5a9000" /></td>
-    <td><img width="570" height="320" src="https://github.com/user-attachments/assets/5be476b0-9d5b-429e-a560-93f824eaeb07" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/dc7693fc-5dfe-4c9a-90d4-47856a5a9000" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5be476b0-9d5b-429e-a560-93f824eaeb07" /></td>
   </tr>
 </table>
 
@@ -87,8 +87,8 @@ The game does not scan for the high quality object archive for the lava indirect
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="570" height="320" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -112,8 +112,8 @@ Fading light arrow animations are missing. (yet does not affect Egg Fleet's UFO*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="" /></td>
-    <td><img width="570" height="320" src="" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
