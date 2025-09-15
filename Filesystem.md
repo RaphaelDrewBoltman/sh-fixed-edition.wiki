@@ -44,7 +44,7 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
 </table>
 
 <h3>|| Stage Object Fixes</h3>
-Examples: Grand Metropolis/Power Plant Energy Pipe, Bullet Station Rail Change Switches and Boards.
+Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches and Boards.
 
 <div align="center"></div>
 <table>
@@ -53,10 +53,28 @@ Examples: Grand Metropolis/Power Plant Energy Pipe, Bullet Station Rail Change S
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/03d22cc4-4373-4059-862b-ef78714d29e3" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/77431dd5-75c0-4764-b1ef-ca701c75391e" /></td>
   </tr>
 </table>
+<ul>
+  <li>Objects in Multiplayer's Frog Forest are not the same as the final ones (as seen in the screenshots and as an example, the frog lacks vertex colors), making them look off once you look at both side-by-side. Fixed Edition reuses the same models used in Frog Forest, replacing each object from the 2P version of the stage with the normal one.</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/882bc941-5771-40ff-b2a7-f7966d2d9e09" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/f91c2b81-f63d-43c6-a65d-873c536cc732" /></td>
+  </tr>
+</table>
+<ul>
+  <li>The Switch and the Switch Board on Bullet Station use a different model, as respectively the switch has a texture/UV error and the glass part doesn't align with the board itself. Fixed Edition reuses the models for these two objects from Rail Canyon, edited to use the same names from Bullet Station's texture archive.</li>
+</ul>
 
 <h3>|| Missing Textures</h3>
 Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palace waterfall texture.
@@ -68,10 +86,28 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
+<ul>
+  <li>.</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
+  </tr>
+</table>
+<ul>
+  <li>.</li>
+</ul>
 
 <h3>Fixed Textures</h3>
 Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoother raindrops, Chroma environment map, among others.
@@ -83,8 +119,8 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
@@ -98,8 +134,8 @@ Brings the model from the PlayStation 2 port and textures from the GameCube port
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
@@ -150,8 +186,8 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
@@ -165,17 +201,10 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="" /></td>
+    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
 <br><br><br>
 <i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
-
-<img width="640" height="480" alt="Tsonic_win_ASj6xcqB3r" src="" />
-<img width="1588" height="888" alt="Tsonic_win_03rFiuLe9E" src="" />
-<img width="640" height="480" alt="Tsonic_win_YeJdh6TFNM" src="" />
-<img width="1588" height="888" alt="Tsonic_win_uHM24O3DKk" src="" />
-<img width="640" height="480" alt="Tsonic_win_ubr8gnEV5s" src="" />
-<img width="1588" height="888" alt="Tsonic_win_AsxhY8emF3" src="" />
