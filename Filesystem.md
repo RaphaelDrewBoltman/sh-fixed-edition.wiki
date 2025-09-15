@@ -35,7 +35,7 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
     <td><img width="507" height="285" src="https://github.com/user-attachments/assets/ed146152-d36b-4f23-841c-56f0f591061b" /></td>
   </tr>
   <tr>
-    <td colspan="2" align="center">In nightlight stages</td>
+    <td colspan="2" align="center">In darker stages</td>
   </tr>
   <tr>
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/23df96cf-cf6d-4b72-967a-0c18f1eb299f" /></td>
@@ -143,7 +143,7 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   </tr>
 </table>
 <ul>
-  <li>.</li>
+  <li>This indirect texture (left) is used for GameCube and Windows ports, while the other (right) is used on XBOX and PlayStation 2 port. As the PC port doesn't render the same effect as GameCube (due to special console materials existing on GC port), it doesn't fully make sense using this type of indirect texture. So, a decision was made to use the XBOX texture, which looked more vivid and appealing to everyone who tested the mod.</li>
 </ul>
 
 <div align="center"></div>
@@ -158,7 +158,7 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   </tr>
 </table>
 <ul>
-  <li>Raindrops</li>
+  <li>Raindrops and Rain itself looked too off compared to the XBOX port, not to mention how sharp and bold the drops were when touching the ground. After a bit of research, It seemed as these textures came from the PS2 port. Easily porting the particles/textures from XBOX to PC did the trick, along with changing the raindrops to be more smoother and with less opacity, to mimic real drops.</li>
 </ul>
 
 <div align="center"></div>
@@ -177,7 +177,7 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   </tr>
 </table>
 <ul>
-  <li>.</li>
+  <li>The env map texture on the right is used on the XBOX port of the game. When checking on both ports (XB and PC), it looked more colorful and in touch with the objects. It also gave this "fake multi-material" look to them. It is more noticeable in darker lighting/stages.</li>
 </ul>
 
 <h3>Omega Fix</h3>
@@ -245,6 +245,10 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
     <td><img width="380" height="285" src="" /></td>
     <td><img width="507" height="285" src="" /></td>
   </tr>
+  <tr>
+    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/1/1d/SonicHeroes_BigTextureWindows.png" /></td>
+    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/4/40/SonicHeroes_BigTextureConsoles.png" /></td>
+  </tr>
 </table>
 
 <h3>Team Super Winning Animation</h3>
@@ -264,11 +268,3 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
 
 <br><br><br>
 <i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
-
-<img width="640" height="480" alt="Tsonic_win_oaOfdeuHTj" src="" />
-<img width="1600" height="900" alt="Tsonic_win_bmT5WkM5xc" src="" />
-<img width="640" height="480" alt="Tsonic_win_fqSxBqXB7k" src="" />
-<img width="1600" height="900" alt="Tsonic_win_SIEgL0Iila" src="" />
-<img width="640" height="480" alt="Tsonic_win_9nLfs9fODU" src="" />
-<img width="1600" height="900" alt="Tsonic_win_NMDRX0OQg4" src="" />
-
