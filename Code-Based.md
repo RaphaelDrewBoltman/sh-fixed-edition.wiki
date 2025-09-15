@@ -112,8 +112,8 @@ Fading light arrow animations are missing. (yet does not affect Egg Fleet's UFO*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/6832e5d5-b2a1-47f1-9ade-ee067faf1e90" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5bce82d3-7305-4792-8498-74af850e678a" /></td>
   </tr>
 </table>
 
@@ -127,10 +127,26 @@ Similar Effect that can be found on the GameCube port.
     <th>Windows (vanilla)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="" /></td>
-    <td><img width="570" height="320" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a64838df-6724-4542-afb4-b5df21e80773" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a2cd3041-6f9b-429b-95f2-c6ba4124374c" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/cf68eaff-415a-4c36-b04c-97de356e6459" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/85ee08de-f866-48ac-9914-25d1371bce19" /></td>
   </tr>
 </table>
 
 <h3>|| No Exit Prompt</h3>
 Kell is a God.
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/3a5e09a5-0280-489e-b39c-4ab55b0285f8" /></td>
+    <td align ="center">Straight up kills the game after pressing the Close<br>button on the window, or pressing 'Alt+F4'</td>
+  </tr>
+</table>
