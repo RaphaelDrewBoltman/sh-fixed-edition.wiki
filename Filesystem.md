@@ -27,8 +27,19 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/441a15d8-5576-4ce3-8f22-b017343f0790" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/75958624-bb64-4e29-af58-3af2a8185bbd" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/082baec6-5c95-47fc-9e49-e193e441e10b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/ed146152-d36b-4f23-841c-56f0f591061b" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">In nightlight stages</td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/23df96cf-cf6d-4b72-967a-0c18f1eb299f" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/e66206c1-f9d1-441a-89c7-f57f2b7b64eb" /></td>
   </tr>
 </table>
 
@@ -161,3 +172,10 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
 
 <br><br><br>
 <i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
+
+<img width="640" height="480" alt="Tsonic_win_ASj6xcqB3r" src="" />
+<img width="1588" height="888" alt="Tsonic_win_03rFiuLe9E" src="" />
+<img width="640" height="480" alt="Tsonic_win_YeJdh6TFNM" src="" />
+<img width="1588" height="888" alt="Tsonic_win_uHM24O3DKk" src="" />
+<img width="640" height="480" alt="Tsonic_win_ubr8gnEV5s" src="" />
+<img width="1588" height="888" alt="Tsonic_win_AsxhY8emF3" src="" />
