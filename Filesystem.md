@@ -27,12 +27,8 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -46,16 +42,8 @@ Examples: Grand Metropolis/Power Plant Energy Pipe, Bullet Station Rail Change S
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -69,16 +57,8 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -92,24 +72,8 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
     <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
-  </tr>
-  <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
   </tr>
 </table>
 
@@ -123,8 +87,8 @@ Brings the model from the PlayStation 2 port and textures from the GameCube port
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -175,8 +139,8 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -190,8 +154,8 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
