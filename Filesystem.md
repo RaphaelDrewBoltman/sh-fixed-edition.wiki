@@ -119,10 +119,66 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d473f96c-5d17-465a-bfa1-110efd5d0ad6" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/46f8d3e5-aa7d-41be-8aec-5992983aa1fa" /></td>
   </tr>
 </table>
+<ul>
+  <li>The indirect texture used for Mystic Mansion is the same as the water indirect texture from Seaside Hill/Ocean Palace. The XBOX port uses a different texture and it's a similar, high resolution texture from the animated texture version (mostly seen on PS2 or via hacking the game).</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d78c9e6a-5e3c-4f0e-bfc8-4bb6dd5f4fbe" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/544c9535-1d94-4e98-b7ec-dcd0937745aa" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/6/69/SonicHeroes-S03_tikan2-Windows.png" /></td>
+    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/2/2d/SonicHeroes-S03_tikan2-XboxPS2.png" /></td>
+  </tr>
+</table>
+<ul>
+  <li>.</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/abce1656-0c4d-425f-9d03-7ded86ce8547" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/967ada46-2b89-47ec-8851-c04fb0f283a8" /></td>
+  </tr>
+</table>
+<ul>
+  <li>Raindrops</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a8471870-38f0-403b-a003-4ea5bed0b376" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/b9fd2e22-2e8f-4699-b531-97ff70fee2c7" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/0b5ef8c5-ffdf-4221-96ff-5596331eca5b" /></td>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/5f0adfb1-81c6-4e14-9e1f-52351210718a" /></td>
+  </tr>
+</table>
+<ul>
+  <li>.</li>
+</ul>
 
 <h3>Omega Fix</h3>
 Brings the model from the PlayStation 2 port and textures from the GameCube port, only its decals from PC since they are better in quality compared with the other ports.*
@@ -209,7 +265,10 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
 <br><br><br>
 <i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
 
-<img width="640" height="480" alt="Tsonic_win_P3IxUOnTSp" src="https://github.com/user-attachments/assets/e99b7698-ebe7-4ffe-9e09-bb09ccf9b308" />
-<img width="1600" height="900" alt="Tsonic_win_6C4aUYyOin" src="" />
-<img width="640" height="480" alt="Tsonic_win_jhkapF8yjX" src="" />
-<img width="1600" height="900" alt="Tsonic_win_maFMGNsxcZ" src="" />
+<img width="640" height="480" alt="Tsonic_win_oaOfdeuHTj" src="" />
+<img width="1600" height="900" alt="Tsonic_win_bmT5WkM5xc" src="" />
+<img width="640" height="480" alt="Tsonic_win_fqSxBqXB7k" src="" />
+<img width="1600" height="900" alt="Tsonic_win_SIEgL0Iila" src="" />
+<img width="640" height="480" alt="Tsonic_win_9nLfs9fODU" src="" />
+<img width="1600" height="900" alt="Tsonic_win_NMDRX0OQg4" src="" />
+
