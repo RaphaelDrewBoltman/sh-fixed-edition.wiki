@@ -86,12 +86,12 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/e99b7698-ebe7-4ffe-9e09-bb09ccf9b308" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/6b58997f-16c1-4feb-88a0-95fd3d2d1adc" /></td>
   </tr>
 </table>
 <ul>
-  <li>.</li>
+  <li>This effect isn't present on the Windows port of Sonic Heroes. It can be easily be brought back my grabbing the common effects texture file from either GameCube, XBOX or PlayStation 2</li>
 </ul>
 
 <div align="center"></div>
@@ -101,12 +101,12 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c9a90fbb-01ce-454d-bd7c-ec59b53a8229" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/9b1a2ee5-2679-4afd-964c-c6418f847ac6" /></td>
   </tr>
 </table>
 <ul>
-  <li>.</li>
+  <li>This texture was still using its GameCube/XBOX version, as those are transparent windows and below the texture it's a special material simulating a window reflection. A quick fix was made, by simply making the transparent parts blue.</li>
 </ul>
 
 <h3>Fixed Textures</h3>
@@ -208,3 +208,8 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
 
 <br><br><br>
 <i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
+
+<img width="640" height="480" alt="Tsonic_win_P3IxUOnTSp" src="https://github.com/user-attachments/assets/e99b7698-ebe7-4ffe-9e09-bb09ccf9b308" />
+<img width="1600" height="900" alt="Tsonic_win_6C4aUYyOin" src="" />
+<img width="640" height="480" alt="Tsonic_win_jhkapF8yjX" src="" />
+<img width="1600" height="900" alt="Tsonic_win_maFMGNsxcZ" src="" />
