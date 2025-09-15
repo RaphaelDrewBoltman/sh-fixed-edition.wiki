@@ -83,7 +83,7 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
 </table>
 
 <h3>Fixed Textures</h3>
-Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoother raindrops, Chroma environment map, along others.
+Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoother raindrops, Chroma environment map, among others.
 
 <div align="center"></div>
 <table>
@@ -98,6 +98,10 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   <tr>
     <td><img width="380" height="285" src="" /></td>
     <td><img width="507" height="285" src="" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
   <tr>
     <td><img width="380" height="285" src="" /></td>
