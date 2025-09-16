@@ -3,3 +3,5 @@
 * [Code Based](Code-Based)
 * [Filesystem](Filesystem)
 * [Missing Fixes](Missing-Fixes)
+
+[Credits](Credits)
