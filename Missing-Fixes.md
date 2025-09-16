@@ -69,7 +69,7 @@ Similar to the text on menu prompts and credits, the Lens Flare doesn't resize p
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/35a5a255-83fd-42d0-834b-b47c21aeacd6" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/936debbb-133e-4891-90f1-530e6459a83" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/37c85565-eb98-498e-9f86-a3de9121586d" /></td>
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/16091dd9-566c-45b7-9d41-e61893e2e496" /></td>
   </tr>
 </table>
@@ -82,7 +82,17 @@ Missing feature on PC, causing characters to go faster on loops.
 <h3>|| Power Plant Transparency Issues</h3>
 No use of transparency on the stage (more specifically the green arrows and the Eggman's symbol on the caps).**
 
-
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube</th>
+    <th>Windows</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/6f215fd9-84eb-47da-8a3a-27dc3936dcaf" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/5d997583-c962-4563-87fc-6a49e25f214c" /></td>
+  </tr>
+</table>
 
 <h3>|| Power Plant Steps</h3>
 Steps from the Storage Tank don't have their flicker effect.
@@ -90,24 +100,64 @@ Steps from the Storage Tank don't have their flicker effect.
 
 
 <h3>|| Rail Grinding Effect</h3>
-Unused in the game completely as well, there's a model for a rail grinding effect, similar to Sonic Adventure 2.
+Unused in the game completely as well, there are 3 models for a rail grinding effect (EF_GLIND0.DFF, EF_GLIND1.DFF & EF_GLIND2.DFF), similar to Sonic Adventure 2.
 
-
+<div align="center"></div>
+<table>
+  <tr>
+    <th>EF_GLIND1.DFF</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/2102a387-9e73-49f0-a8ea-4f70f114e3c7" /></td>
+  </tr>
+</table>
 
 <h3>|| Final Fortress Laser Beam Disabled Backface Culling</h3>
 Backface Culling is rendered as 'front' instead of 'none', making the laser beam a bit incomplete.**
 
-
+<div align="center"></div>
+<table>
+  <tr>
+    <th colspan="2">Laser Beam, Front and Back views</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://tcrf.net/images/3/30/SH_FF_Laser_Front.jpg" /></td>
+    <td><img width="380" height="285" src="https://tcrf.net/images/2/2b/SH_FF_Laser_Behind.png" /></td>
+  </tr>
+</table>
 
 <h3>|| Final Fortress Laser Beam Effect Display</h3>
 An effect that should appear before and during the laser beam activation, which is not rendered correctly.
 
-
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube</th>
+    <th>Windows</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/86fd1605-5634-4139-bfa9-62b6f1dbe088" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d00fc5b4-0c33-40c0-81cf-4d169107bc89" /></td>
+  </tr>
+</table>
+<ul>
+  <li>If it is hard to notice, it's the moon-shaped like effects you see around the red laser beam</li>
+</ul>
 
 <h3>|| Boss Defeat Explosion</h3>
-Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatross), present on the GameCube port.
+Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatross), present only on the GameCube port.
 
-
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube</th>
+    <th>Windows</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/be3473fb-6dfb-43f2-947d-f7768a84909f" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
+  </tr>
+</table>
 
 <br><br><br>
 <i>** - This fix contains a workaround that affects file changes. However, it is better if this fix was contained in a code-based matter.</i>
