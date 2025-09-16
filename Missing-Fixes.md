@@ -1,26 +1,113 @@
-<h3>Menu Prompt/Credits Text Size</h3>
+<h3>|| Menu Prompt/Credits Text Size</h3>
 The text on the menu prompts and credits don't resize properly, causing them to be smaller at bigger screen resolutions.
-<h3>Cheese on the Main Menu</h3>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>What it's supposed to happen (res. at 640x480)</th>
+    <th>What happens in larger resolutions (res. at 1280x960)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/f53b25d2-e6f3-48f9-b64d-9333b01268df" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/2dd1e1c5-13c7-4134-b9b7-1a530e0d6d63" /></td>
+  </tr>
+</table>
+
+<h3>|| Cheese on the Main Menu</h3>
 Cheese doesn't appear in the menu in every port. However, the PC port contains unused animations for his menu idling and lock-in pose.
-<h3>Broken Env Map Lighting</h3>
+
+
+
+<h3>|| Broken Env Map Lighting</h3>
 Environmental Maps don't get affected by stage lighting, making them still show and not blend in darker lightings.
-<h3>Fade-Out Effects</h3>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube (accurate)</th>
+    <th>Windows (inaccurate)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/b9b915ff-afd7-46cc-9b4c-d9da1018ccd4" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/e88f0ec7-7108-4059-bd15-20ababfedf60" /></td>
+  </tr>
+</table>
+
+<h3>|| Fade-Out Effects</h3>
 Unlike on consoles, Some effects don't fade-out on PC.
-<h3>Sun Lens Flare Size</h3>
+
+
+
+<h3>|| Invincibility Effect when Jumping in Fly Formation</h3>
+When jumping in Fly Formation, there's a conflict with the invincibility effect and the jumpball effect, making the latter to not show for Fly and Speed characters.
+
+<div align="center"></div>
+<table>
+  <tr>
+    <td align="center">Speed Formation</td>
+    <th>Fly Formation</th>
+    <td align="center">Power Formation</td>
+  </tr>
+  <tr>
+    <td><img width="340" height="256" src="https://github.com/user-attachments/assets/7e3cba76-511b-4a15-a398-f34f33a1205d" /></td>
+    <td><img width="340" height="256" src="https://github.com/user-attachments/assets/8f477dbd-ec80-43ba-ae60-72375059a24f" /></td>
+    <td><img width="340" height="256" src="https://github.com/user-attachments/assets/0864853f-0781-487e-80bc-d489d2a0c4e1" /></td>
+  </tr>
+</table>
+
+<h3>|| Sun Lens Flare Size</h3>
 Similar to the text on menu prompts and credits, the Lens Flare doesn't resize properly, causing the object to be smaller at bigger screen resolutions.
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>What it's supposed to happen (res. at 640x480)</th>
+    <th>What happens in larger resolutions (res. at 1280x960)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/816667b4-bb33-44b3-bea4-5e3c21fa6546" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/35a5a255-83fd-42d0-834b-b47c21aeacd6" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/936debbb-133e-4891-90f1-530e6459a83" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/16091dd9-566c-45b7-9d41-e61893e2e496" /></td>
+  </tr>
+</table>
+
 <h3>Stage Speed Cap</h3>
 Missing feature on PC, causing characters to go faster on loops.
-<h3>Power Plant Transparency Issues</h3>
+
+
+
+<h3>|| Power Plant Transparency Issues</h3>
 No use of transparency on the stage (more specifically the green arrows and the Eggman's symbol on the caps).**
-<h3>Power Plant Steps</h3>
+
+
+
+<h3>|| Power Plant Steps</h3>
 Steps from the Storage Tank don't have their flicker effect.
-<h3>Rail Grinding Effect</h3>
+
+
+
+<h3>|| Rail Grinding Effect</h3>
 Unused in the game completely as well, there's a model for a rail grinding effect, similar to Sonic Adventure 2.
-<h3>Final Fortress Laser Beam Disabled Backface Culling</h3>
+
+
+
+<h3>|| Final Fortress Laser Beam Disabled Backface Culling</h3>
 Backface Culling is rendered as 'front' instead of 'none', making the laser beam a bit incomplete.**
-<h3>Final Fortress Laser Beam Effect Display</h3>
+
+
+
+<h3>|| Final Fortress Laser Beam Effect Display</h3>
 An effect that should appear before and during the laser beam activation, which is not rendered correctly.
-<h3>Boss Defeat Explosion</h3>
+
+
+
+<h3>|| Boss Defeat Explosion</h3>
 Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatross), present on the GameCube port.
+
+
+
 <br><br><br>
 <i>** - This fix contains a workaround that affects file changes. However, it is better if this fix was contained in a code-based matter.</i>
