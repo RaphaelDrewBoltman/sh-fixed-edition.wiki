@@ -109,7 +109,7 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
   <li>This texture was still using its GameCube/XBOX version, as those are transparent windows and below the texture it's a special material simulating a window reflection. A quick fix was made, by simply making the transparent parts blue.</li>
 </ul>
 
-<h3>Fixed Textures</h3>
+<h3>|| Fixed Textures</h3>
 Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoother raindrops, Chroma environment map, among others.
 
 <div align="center"></div>
@@ -180,7 +180,7 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   <li>The env map texture on the right is used on the XBOX port of the game. When checking on both ports (XB and PC), it looked more colorful and in touch with the objects. It also gave this "fake multi-material" look to them. It is more noticeable in darker lighting/stages.</li>
 </ul>
 
-<h3>Omega Fix</h3>
+<h3>|| Omega Fix</h3>
 Brings the model from the PlayStation 2 port and textures from the GameCube port, only its decals from PC since they are better in quality compared with the other ports.*
 
 <div align="center"></div>
@@ -190,12 +190,16 @@ Brings the model from the PlayStation 2 port and textures from the GameCube port
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c673c75d-aec0-417d-9ab6-a63df80600b7" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/4e5b41b9-36da-45a0-a483-2ccec79f75a4" /></td>
   </tr>
 </table>
+<ul>
+  <li>Despite being a lower poly model compared to others, the UV are more accurate and materials are more simpler and acceptable for PC, rather than using the GC/XB model which ultimately wouldn't work due to special console materials. The model used for the PC is similar to the model on the PS2 prototype, or it could be a special console material removal that was made on the model's structure that made Omega look like that.</li>
+  <li>for SH Fixed Edition, it wasn't made any edits to the model giving how hard working that would be (there's around 40 materials if I'm not mistaken, not to mention UV placement) and I wanted to deliver a model without edits made by the user, not until Triangle List is implemented correctly to shorten the model's size.</li>
+</ul>
 
-<h3>Cream Fix</h3>
+<h3>|| Cream Fix</h3>
 Brings the model from GC, whereas the PC port contained broken vertices of her eyelids on her back.*
 
 <div align="center"></div>
@@ -216,8 +220,11 @@ Brings the model from GC, whereas the PC port contained broken vertices of her e
     <td><img width="300" height="300" src="https://github.com/user-attachments/assets/22cba630-b0ea-4a25-b64b-dd86934e491c" /></td>
   </tr>
 </table>
+<ul>
+  <li>The model is also present in the PS2 prototype. This could only mean the PC port reused previous work in progress assets while developing the port, making Cream having this issue on her back.</li>
+</ul>
 
-<h3>Cheese Fix</h3>
+<h3>|| Cheese Fix</h3>
 Brings the model from GC, as his PC model had his eyes outside of his head, consequently fixing his eye animation of his winning animation.*
 
 <div align="center"></div>
@@ -232,7 +239,7 @@ Brings the model from GC, as his PC model had his eyes outside of his head, cons
   </tr>
 </table>
 
-<h3>Big Fix</h3>
+<h3>|| Big Fix</h3>
 Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
 
 <div align="center"></div>
@@ -242,16 +249,19 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c946a4a9-ac3f-4931-bcb5-5894099e5dce" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/05d7d462-9f7c-43fb-9052-6b764d46c6a1" /></td>
   </tr>
   <tr>
     <td align="center"><img width="128" height="128" src="https://tcrf.net/images/1/1d/SonicHeroes_BigTextureWindows.png" /></td>
     <td align="center"><img width="128" height="128" src="https://tcrf.net/images/4/40/SonicHeroes_BigTextureConsoles.png" /></td>
   </tr>
 </table>
+<ul>
+  <li>A fun fact about this texture is that it's the same texture from the PS2 prototype (or at least an earlier version of the game when it was still in production), although later edited for this port to have Big's colors that we know today. Unfortunately it wasn't the best decision giving how noticeable the lack of a single color made to be on a character...</li>
+</ul>
 
-<h3>Team Super Winning Animation</h3>
+<h3>|| Team Super Winning Animation</h3>
 Team Super doesn't touch on each when doing their winning pose (fist bump and a high five).
 
 <div align="center"></div>
@@ -261,10 +271,22 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="" /></td>
-    <td><img width="507" height="285" src="" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4b10ee19-d206-4f95-bf0e-78f881e29fc6" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/b8288cce-e6cb-4df3-baf1-3bfe2c3c231c" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/0bac3571-f5f0-460e-9b82-efa7089ce27c" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/1bcda3d0-6c8b-477d-9c4c-b47a3a4026e3" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4cf10861-d078-416c-96e3-5b9330657d76" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/c76efc5d-d554-4c30-b735-d10d5eef8e7e" /></td>
   </tr>
 </table>
+<ul>
+  <li>Team Sonic and Team Super basically share the same position in-code, leaving the rest of it through animation. This ultimately affects Team Super Sonic's position from the animation making them not interact with each other. Team Sonic's root position in the animation is all 0,0,0 and in code is 0,0,0 for Sonic 6,0,6 for Tails and -6,0,6 for Knuckles. as for Team Super, they were using the same in-code position but were interacting in the vanilla animation if opened via a program like Blender; as a result, both positions would be conflicting with each other making it look what we see in the vanilla game, in every port.</li>
+<li>Both animations for Knuckles and Tails had to be edited to accommodate with the code positions, making this fix the most satisfying thing of all of this mod.</li>
+</ul>
 
 <br><br><br>
-<i>* - These are already applied for other mods like Character Overhaul or HD GUI</i>
+<i>* - These are already applied for other mods like Character Overhaul or any other mod that has major changes on these models.</i>
