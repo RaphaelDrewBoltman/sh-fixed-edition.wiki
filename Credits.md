@@ -20,6 +20,8 @@
 
 **[dreamsyntax](http://github.com/dreamsyntax)** - Beta Testing
 
+**Accelerate** - Beta Testing
+
 **[Shadowth117](http://github.com/Shadowth117)** - Reporting the Final Fortress Laser Beam Wrong Culling
 
 **Jomanakk** - Reporting the Blending issues, Fade-Out Effects and Boss Defeat Explosion
