@@ -38,15 +38,17 @@ Unlike on consoles, Some effects don't fade-out on PC.
 
 
 
-<h3>|| Invincibility Effect when Jumping in Fly Formation</h3>
+<h3>|| Invincibility Effect when Jumping in Fly Formation/Gliding in Power Formation</h3>
 When jumping in Fly Formation, there's a conflict with the invincibility effect and the jumpball effect, making the latter to not show for Fly and Speed characters.
+<br>
+The same happens when gliding in Power Formation, as the jumpball effect will not show for Fly and Speed characters as well. (Needs new screenshot!)
 
 <div align="center"></div>
 <table>
   <tr>
     <td align="center">Speed Formation</td>
     <th>Fly Formation</th>
-    <td align="center">Power Formation</td>
+    <td align="center">Power Formation (Needs new screenshot!)</td>
   </tr>
   <tr>
     <td><img width="340" height="256" src="https://github.com/user-attachments/assets/7e3cba76-511b-4a15-a398-f34f33a1205d" /></td>
@@ -74,10 +76,23 @@ Similar to the text on menu prompts and credits, the Lens Flare doesn't resize p
   </tr>
 </table>
 
-<h3>Stage Speed Cap</h3>
+<h3>|| Stage Speed Cap</h3>
 Missing feature on PC, causing characters to go faster on loops.
 
+<h3>|| Chaotix Recital's Wrong Spotlight Colors</h3>
+Spotlights for Team Chaotix's Team Blast are seemingly using one color (all purple) instead of three (purple, orange and green).
 
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube</th>
+    <th>Windows</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/3bd57350-1d80-475e-b9f6-ab0d5792886d" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/3ff537c3-856b-47ec-9564-c44265be5882" /></td>
+  </tr>
+</table>
 
 <h3>|| Power Plant Transparency Issues</h3>
 No use of transparency on the stage (more specifically the green arrows and the Eggman's symbol on the caps).**
@@ -158,6 +173,10 @@ Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatros
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
   </tr>
 </table>
+
+<h3>|| Missing Logos on Credits</h3>
+<b>ADX</b> and <b>SofDec</b> logos are missing in the game's code. Adding them to the credits text file (or porting the same file from GC/XB to PC) will cause a crash.
+
 
 <br><br><br>
 <i>** - This fix contains a workaround that affects file changes. However, it is better if this fix was contained in a code-based matter.</i>
