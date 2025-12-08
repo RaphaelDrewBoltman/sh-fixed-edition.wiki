@@ -47,6 +47,31 @@ Shadow's tornado effect is single-sided, caused by an incorrect culling material
   </tr>
 </table>
 
+<h3>|| Shadow's Chaos Emerald</h3>
+Chaos Emerald from Chaos Inferno has different blending compared to other ports. Not to mention its model and blending is vastly different from SA2.
+<br>
+SH Fixed Edition lets you choose between 3 different blending styles: Original/Untouched, Console Style, SA2 Style
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>GameCube</th>
+    <th>Windows</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="427" height="320" src="https://github.com/user-attachments/assets/9600d752-f15b-4022-9c45-399fe0d92d9d" /></td>
+    <td align="center"><img width="427" height="320" src="https://github.com/user-attachments/assets/685bfcf7-ac45-44db-a0dd-3ac7ca89c7f8" /></td>
+  </tr>
+  <tr>
+    <th>SH:FE (Console Style)</th>
+    <th>SH:FE (SA2 Style)</th>
+  </tr>
+  <tr>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/9009411b-4f0d-4e26-a692-4f130e4e86f9" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/ed4b8f1c-651d-4c88-b5c1-9bf2aae67c8f" /></td>
+  </tr>
+</table>
+
 <h3>|| Signal Monitor Flickering</h3>
 Flickering animation present in GC/XB ports that is missing on PC.
 
@@ -74,6 +99,37 @@ Leadership Crown Texture is missing from the 2P Bobsled Race HUD.
   <tr>
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/dc7693fc-5dfe-4c9a-90d4-47856a5a9000" /></td>
     <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5be476b0-9d5b-429e-a560-93f824eaeb07" /></td>
+  </tr>
+</table>
+
+<h3>|| TXC (Texture Pattern Animation)</h3>
+Makes use of texture animation (similar to the PS2 port) rather than indirect shaders. Takes effect on Seaside Hill, Ocean Palace, Grand Metropolis, Power Plant, Frog Forest, Lost Jungle, Hang Castle and Mystic Mansion.
+<br>
+<i>Trivia: These animations exist in the game files of the Windows port, vanilla itself. You can find textures of the same, as well as stage geometry that use those (called sXX<b>_h</b> / stgXX<b>_h</b>) and a TXC file which is used for texture pattern animation in general. There might have been ideas for a toggle originally but never got into the final cut.</i>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <td colspan="2" align="center"><b>Seaside Hill</b></td>
+  </tr>
+  <tr>
+    <td align="center">Indirect Shaders</td>
+    <td align="center">Texture Pattern Animation</td>
+  </tr>
+  <tr>
+    <td align="center"><img width="507" height="285" src="https://github.com/user-attachments/assets/e4a2d4f0-722e-43bb-a4fe-d7c7e71bd151" /></td>
+    <td align="center"><img width="507" height="285" src="https://github.com/user-attachments/assets/9ee6abf6-bfb2-4d15-a5b7-2fce3c37ea48" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><b>Mystic Mansion</b></td>
+  </tr>
+  <tr>
+    <td align="center">Indirect Shaders</td>
+    <td align="center">Texture Pattern Animation</td>
+  </tr>
+  <tr>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/bef100dd-e61d-4420-8715-881ace58ffdf" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/a803fa82-e69b-4a0b-8016-bc07e1d799b1" /></td>
   </tr>
 </table>
 
