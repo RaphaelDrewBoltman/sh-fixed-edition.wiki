@@ -44,7 +44,7 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
 </table>
 
 <h3>|| Stage Object Fixes</h3>
-Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches and Boards.
+Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches and Boards, and Mystic Mansion's Torch Sphere Room.
 
 <div align="center"></div>
 <table>
@@ -74,6 +74,22 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
 </table>
 <ul>
   <li>The Switch and the Switch Board on Bullet Station use a different model, as respectively the switch has a texture/UV error and the glass part doesn't align with the board itself. Fixed Edition reuses the models for these two objects from Rail Canyon, edited to use the same names from Bullet Station's texture archive.</li>
+</ul>
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/cd0de268-d4d0-40e0-8c49-ce1f3d34daca" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/70fa5db7-22c0-459e-9c18-f356a452772a" /></td>
+  </tr>
+</table>
+<ul>
+  <li>Despite the stage geometry being broken on Windows port (the sphere background should be cyan (or white/light blue on PS2)), the object for the "animated web sphere" is duplicated, causing to be used 4 times than the usual. Not only that, one duplication is bigger than whats supposed to be, making it not visible unless outside of the cyan sphere.</li>
+  <li><i>I personally would like some input on this one! If i should change the colors or if I should change something that could be better for the public. So far people on Discord preferred how this one looks some far, so I'm maintaining until further input from public users.</i></li>
 </ul>
 
 <h3>|| Missing Textures</h3>
@@ -179,6 +195,30 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
 <ul>
   <li>The env map texture on the right is used on the XBOX port of the game. When checking on both ports (XB and PC), it looked more colorful and in touch with the objects. It also gave this "fake multi-material" look to them. It is more noticeable in darker lighting/stages.</li>
 </ul>
+
+<h3>|| Rouge Fix</h3>
+Compared to her CGI model, her gloves show a different color than what her in-game model has. I also brought the model from GameCube port and edited its structure to make it work for PC.*
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/64f37916-8e8f-4e19-b289-0c491214ba4f" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/8f8f4282-f659-4d04-9d18-2828fd96b55a" /></td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td colspan="2" align="center"><i>CGI References</i></td>
+  </tr>
+  <tr>
+    <td><img width="240" height="240" src="https://github.com/user-attachments/assets/5748d95d-a157-435c-9afc-d85bb5e99912" /></td>
+    <td><img width="240" height="240" src="https://github.com/user-attachments/assets/c24a40c1-2229-4423-b0cd-5ed083de3c3f" /></td>
+  </tr>
+</table>
 
 <h3>|| Omega Fix</h3>
 Brings the model from the PlayStation 2 port and textures from the GameCube port, only its decals from PC since they are better in quality compared with the other ports.*
