@@ -93,7 +93,7 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
 </table>
 <ul>
   <li>Despite the stage geometry being broken on Windows port (the sphere background should be cyan (or white/light blue on PS2)), the object for the "animated web sphere" is duplicated, causing to be used 4 times than the usual. Not only that, one duplication is bigger than whats supposed to be, making it not visible unless outside of the cyan sphere.</li>
-  <li><i>I personally would like some input on this one! If i should change the colors or if I should change something that could be better for the public. So far people on Discord preferred how this one looks some far, so I'm maintaining until further input from public users.</i></li>
+  <li><i>I personally would like some input on this one! If i should change the colors or if I should change something that could be better for the public. So far people on Discord preferred how this one looks, so I'm maintaining until further input from public users.</i></li>
 </ul>
 
 
