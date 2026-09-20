@@ -158,7 +158,7 @@ An effect that should appear before and during the laser beam activation, which 
 </ul>
 
 
-Dark Chao's Mouth
+<h3>|| Dark Chao's Mouth</h3>
 The mouth of Dark Chao is rendered incorrectly, causing it to be see-through.
 
 
