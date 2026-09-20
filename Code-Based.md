@@ -15,10 +15,34 @@ Enables Demo Mode that is leftover in the Windows port of the game.
 
 <h3>|| Knuckles Cut-Off Line</h3>
 Knuckles gets cut-off by the screen fade.
+
+<h3>|| Cheese on the Main Menu</h3>
+Cheese doesn't appear in the menu in every port. However, the PC port contains unused animations for his menu idling and lock-in pose.
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/12b2ed36-1383-468e-9bce-92d367aaad3b" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/505cde06-2913-4ae0-8311-97cc92bee41d" /></td>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c7e4ed9f-ca9f-4f42-8fe0-6a617fd5cc48" /></td>
+    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/d5b99f0d-7dd7-453c-a871-137f96b73902" /></td>
+  </tr>
+</table>
+
+
+<h3>|| Stage Speed Cap</h3>
+Missing feature on PC, causing characters to go faster on loops.
+Courtesy of Ryan Bevins for fixing this issue.
+
 <h3>|| Speed Formation Damage Stun Fix</h3>
 Fixes the Damage Stun on Speed Formation Characters (Sonic/Super, Shadow, Amy, Espio).
 <br>
-Courtesy of AkoSiRyan for finding the fix originally!
+Courtesy of Ryan Bevins for finding the fix originally!
 
 <div align="center"></div>
 <table>
@@ -103,7 +127,7 @@ Leadership Crown Texture is missing from the 2P Bobsled Race HUD.
 </table>
 
 <h3>|| TXC (Texture Pattern Animation)</h3>
-Makes use of texture animation (similar to the PS2 port) rather than indirect shaders. Takes effect on Seaside Hill, Ocean Palace, Grand Metropolis, Power Plant, Frog Forest, Lost Jungle, Hang Castle and Mystic Mansion.
+Disabling the "Indirect Shaders" option will make use of texture animation (similar to the PS2 port). Takes effect on Seaside Hill, Ocean Palace, Grand Metropolis, Power Plant, Frog Forest, Lost Jungle, Hang Castle and Mystic Mansion.
 <br>
 <i>Trivia: These animations exist in the game files of the Windows port, vanilla itself. You can find textures of the same, as well as stage geometry that use those (called sXX<b>_h</b> / stgXX<b>_h</b>) and a TXC file which is used for texture pattern animation in general. There might have been ideas for a toggle originally but never got into the final cut.</i>
 
@@ -191,6 +215,23 @@ Similar Effect that can be found on the GameCube port.
     <td><img width="380" height="285" src="https://github.com/user-attachments/assets/85ee08de-f866-48ac-9914-25d1371bce19" /></td>
   </tr>
 </table>
+
+
+<h3>|| Boss Defeat Explosion</h3>
+Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatross), present only on the GameCube port.
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/be3473fb-6dfb-43f2-947d-f7768a84909f" /></td>
+  </tr>
+</table>
+
 
 <h3>|| No Exit Prompt</h3>
 Kell is a God.
