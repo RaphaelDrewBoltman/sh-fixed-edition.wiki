@@ -1,4 +1,4 @@
-<h3>|| Edited menu text</h3>
+<h3>|| Edited Menu Text</h3>
 Text edited to a proper, more complete and less vague English (English only).
 
 <div align="center"></div>
@@ -16,6 +16,8 @@ Text edited to a proper, more complete and less vague English (English only).
     <td><img width="507" height="285" src="https://github.com/user-attachments/assets/2e7349d7-f54c-48ab-894c-6604b64e8a18" /></td>
   </tr>
 </table>
+
+
 
 <h3>|| Common Object Fixes</h3>
 Object models pulled from the GameCube and XBOX ports to the Windows port.
@@ -42,6 +44,8 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
     <td><img width="507" height="285" src="https://github.com/user-attachments/assets/e66206c1-f9d1-441a-89c7-f57f2b7b64eb" /></td>
   </tr>
 </table>
+
+
 
 <h3>|| Stage Object Fixes</h3>
 Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches and Boards, and Mystic Mansion's Torch Sphere Room.
@@ -92,6 +96,8 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
   <li><i>I personally would like some input on this one! If i should change the colors or if I should change something that could be better for the public. So far people on Discord preferred how this one looks some far, so I'm maintaining until further input from public users.</i></li>
 </ul>
 
+
+
 <h3>|| Missing Textures</h3>
 Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palace waterfall texture.
 
@@ -124,6 +130,8 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
 <ul>
   <li>This texture was still using its GameCube/XBOX version, as those are transparent windows and below the texture it's a special material simulating a window reflection. A quick fix was made, by simply making the transparent parts blue.</li>
 </ul>
+
+
 
 <h3>|| Fixed Textures</h3>
 Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoother raindrops, Chroma environment map, among others.
@@ -196,7 +204,45 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
   <li>The env map texture on the right is used on the XBOX port of the game. When checking on both ports (XB and PC), it looked more colorful and in touch with the objects. It also gave this "fake multi-material" look to them. It is more noticeable in darker lighting/stages.</li>
 </ul>
 
-<h3>|| Rouge Fix</h3>
+
+
+<h3>Texture Adjustments/Improvements</h3>
+A selected amount of textures from the game were adjusted and improved, porting from Sonic Adventure or Sonic Adventure 2, and porting from previous builds of the game like demos, betas, prototypes or even different retail ports. A small amount were edited, however always meeting original assets to avoid conflicts.
+
+<div align="center"></div>
+<table>
+  <tr>
+    <th>Windows (vanilla)</th>
+    <th>Windows (SH:FE)</th>
+  </tr>
+  <tr>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/d770b40d-ab52-4fb9-b49c-9bb6ad74b5f6" />
+    <td align="center"><img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/157c0ce6-2728-4f23-ac78-4a7eb1006fe8" />
+  </tr>
+  <tr>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/ac20527c-8b62-4f18-9b19-051208dc7957" /></td>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/653056bb-e2e8-44ea-8ccc-f3260825e2eb" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/f3349b7b-f209-45f6-9eba-b8227f3dcb7b" /></td>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/3bd95fd2-aecb-4fe2-88a9-306f3ac7969a" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/adffeb30-857e-4ecc-8cfc-75f16c4fd1d4" /></td>
+    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/7da4a1b1-c0ea-4dbf-9468-cbac8a4b529e" /></td>
+  </tr>
+  <tr>
+    <td align="center"><img width="128" height="128" src="https://github.com/user-attachments/assets/c2c1fb0a-20b1-42e6-928d-55ed2b14bdc8" /></td>
+    <td align="center"><img width="256" height="256" src="https://github.com/user-attachments/assets/637626fe-8060-4a91-9ca0-2aca666ff196" /></td>
+  </tr>
+</table>
+
+
+
+<h3>|| Character Fixes</h3>
+<h2>Attention! This section will be reworked at some point.</h2>
+
+<b>|| Rouge the Bat</b><br>
 Compared to her CGI model, her gloves show a different color than what her in-game model has. I also brought the model from GameCube port and edited its structure to make it work for PC.*
 
 <div align="center"></div>
@@ -220,7 +266,7 @@ Compared to her CGI model, her gloves show a different color than what her in-ga
   </tr>
 </table>
 
-<h3>|| Omega Fix</h3>
+<b>|| E-123 Omega</b><br>
 Brings the model from the PlayStation 2 port and textures from the GameCube port, only its decals from PC since they are better in quality compared with the other ports.*
 
 <div align="center"></div>
@@ -239,7 +285,7 @@ Brings the model from the PlayStation 2 port and textures from the GameCube port
   <li>for SH Fixed Edition, it wasn't made any edits to the model giving how hard working that would be (there's around 40 materials if I'm not mistaken, not to mention UV placement) and I wanted to deliver a model without edits made by the user, not until Triangle List is implemented correctly to shorten the model's size.</li>
 </ul>
 
-<h3>|| Cream Fix</h3>
+<b>|| Cream the Rabbit</b><br>
 Brings the model from GC, whereas the PC port contained broken vertices of her eyelids on her back.*
 
 <div align="center"></div>
@@ -264,7 +310,7 @@ Brings the model from GC, whereas the PC port contained broken vertices of her e
   <li>The model is also present in the PS2 prototype. This could only mean the PC port reused previous work in progress assets while developing the port, making Cream having this issue on her back.</li>
 </ul>
 
-<h3>|| Cheese Fix</h3>
+<b>|| Cheese</b><br>
 Brings the model from GC, as his PC model had his eyes outside of his head, consequently fixing his eye animation of his winning animation.*
 
 <div align="center"></div>
@@ -279,7 +325,7 @@ Brings the model from GC, as his PC model had his eyes outside of his head, cons
   </tr>
 </table>
 
-<h3>|| Big Fix</h3>
+<b>|| Big the Cat</b><br>
 Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
 
 <div align="center"></div>
@@ -300,6 +346,8 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
 <ul>
   <li>A fun fact about this texture is that it's the same texture from the PS2 prototype (or at least an earlier version of the game when it was still in production), although later edited for this port to have Big's colors that we know today. Unfortunately it wasn't the best decision giving how noticeable the lack of a single color made to be on a character...</li>
 </ul>
+
+
 
 <h3>|| Team Super Winning Animation</h3>
 Team Super doesn't touch on each when doing their winning pose (fist bump and a high five).
