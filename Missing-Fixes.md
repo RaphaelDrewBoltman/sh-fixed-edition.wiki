@@ -13,10 +13,6 @@ The text on the menu prompts and credits don't resize properly, causing them to 
   </tr>
 </table>
 
-<h3>|| Cheese on the Main Menu</h3>
-Cheese doesn't appear in the menu in every port. However, the PC port contains unused animations for his menu idling and lock-in pose.
-
-
 
 <h3>|| Broken Env Map Lighting</h3>
 Environmental Maps don't get affected by stage lighting, making them still show and not blend in darker lightings.
@@ -33,9 +29,9 @@ Environmental Maps don't get affected by stage lighting, making them still show 
   </tr>
 </table>
 
+
 <h3>|| Fade-Out Effects</h3>
 Unlike on consoles, Some effects don't fade-out on PC.
-
 
 
 <h3>|| Invincibility Effect when Jumping in Fly Formation/Gliding in Power Formation</h3>
@@ -57,6 +53,7 @@ The same happens when gliding in Power Formation, as the jumpball effect will no
   </tr>
 </table>
 
+
 <h3>|| Sun Lens Flare Size</h3>
 Similar to the text on menu prompts and credits, the Lens Flare doesn't resize properly, causing the object to be smaller at bigger screen resolutions.
 
@@ -76,8 +73,6 @@ Similar to the text on menu prompts and credits, the Lens Flare doesn't resize p
   </tr>
 </table>
 
-<h3>|| Stage Speed Cap</h3>
-Missing feature on PC, causing characters to go faster on loops.
 
 <h3>|| Chaotix Recital's Wrong Spotlight Colors</h3>
 Spotlights for Team Chaotix's Team Blast are seemingly using one color (all purple) instead of three (purple, orange and green).
@@ -94,6 +89,7 @@ Spotlights for Team Chaotix's Team Blast are seemingly using one color (all purp
   </tr>
 </table>
 
+
 <h3>|| Power Plant Transparency Issues</h3>
 No use of transparency on the stage (more specifically the green arrows and the Eggman's symbol on the caps).**
 
@@ -109,9 +105,9 @@ No use of transparency on the stage (more specifically the green arrows and the 
   </tr>
 </table>
 
+
 <h3>|| Power Plant Steps</h3>
 Steps from the Storage Tank don't have their flicker effect.
-
 
 
 <h3>|| Rail Grinding Effect</h3>
@@ -127,6 +123,7 @@ Unused in the game completely as well, there are 3 models for a rail grinding ef
   </tr>
 </table>
 
+
 <h3>|| Final Fortress Laser Beam Disabled Backface Culling</h3>
 Backface Culling is rendered as 'front' instead of 'none', making the laser beam a bit incomplete.**
 
@@ -140,6 +137,7 @@ Backface Culling is rendered as 'front' instead of 'none', making the laser beam
     <td><img width="380" height="285" src="https://tcrf.net/images/2/2b/SH_FF_Laser_Behind.png" /></td>
   </tr>
 </table>
+
 
 <h3>|| Final Fortress Laser Beam Effect Display</h3>
 An effect that should appear before and during the laser beam activation, which is not rendered correctly.
@@ -159,20 +157,25 @@ An effect that should appear before and during the laser beam activation, which 
   <li>If it is hard to notice, it's the moon-shaped like effects you see around the red laser beam</li>
 </ul>
 
-<h3>|| Boss Defeat Explosion</h3>
-Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatross), present only on the GameCube port.
+
+Dark Chao's Mouth
+The mouth of Dark Chao is rendered incorrectly, causing it to be see-through.
+
+
+<h3>|| XBOX Restart/Quit Prompt</h3>
+Present only on the XBOX port of the game, there are prompts that show after pressing the Restart or Exit buttons on a paused stage/special stage.
 
 <div align="center"></div>
 <table>
   <tr>
-    <th>GameCube</th>
-    <th>Windows</th>
+    <th colspan="2">XBOX</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/be3473fb-6dfb-43f2-947d-f7768a84909f" /></td>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/9b17fafd-ecaa-4991-b303-5ab369afb26c" /></td>
+    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/42fe5bde-c10f-4aba-b6c3-27575223e344" /></td>
   </tr>
 </table>
+
 
 <h3>|| Missing Logos on Credits</h3>
 <b>ADX</b> and <b>SofDec</b> logos are missing in the game's code. Adding them to the credits text file (or porting the same file from GC/XB to PC) will cause a crash.
