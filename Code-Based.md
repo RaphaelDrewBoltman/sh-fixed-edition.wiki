@@ -9,7 +9,7 @@ Enables Demo Mode that is leftover in the Windows port of the game.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="570" height="320" src="https://github.com/user-attachments/assets/2c00c136-d955-43e7-87c6-4562cee36aea" /></td>
+    <td><img width="570" height="auto" src="https://github.com/user-attachments/assets/2c00c136-d955-43e7-87c6-4562cee36aea" /></td>
   </tr>
 </table>
 
@@ -25,12 +25,12 @@ Cheese doesn't appear in the menu in every port. However, the PC port contains u
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/12b2ed36-1383-468e-9bce-92d367aaad3b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/505cde06-2913-4ae0-8311-97cc92bee41d" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/12b2ed36-1383-468e-9bce-92d367aaad3b" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/505cde06-2913-4ae0-8311-97cc92bee41d" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c7e4ed9f-ca9f-4f42-8fe0-6a617fd5cc48" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/d5b99f0d-7dd7-453c-a871-137f96b73902" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/c7e4ed9f-ca9f-4f42-8fe0-6a617fd5cc48" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/d5b99f0d-7dd7-453c-a871-137f96b73902" /></td>
   </tr>
 </table>
 
@@ -51,8 +51,8 @@ Courtesy of Ryan Bevins for finding the fix originally!
     <th>Windows (vanilla)</th>
   </tr>
   <tr>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/754d8166-cb45-4d82-97aa-2dfc5dd78b03" /></td>
-    <td><img width="427" height="320" src="https://github.com/user-attachments/assets/a5eadbae-397b-47c0-9466-b4eaade5ce0f" /></td>
+    <td><img width="427" height="auto" src="https://github.com/user-attachments/assets/754d8166-cb45-4d82-97aa-2dfc5dd78b03" /></td>
+    <td><img width="427" height="auto" src="https://github.com/user-attachments/assets/a5eadbae-397b-47c0-9466-b4eaade5ce0f" /></td>
   </tr>
 </table>
 
@@ -66,8 +66,8 @@ Shadow's tornado effect is single-sided, caused by an incorrect culling material
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d939d980-a6a8-49d2-ad3f-d73ddea99cef" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/d70e06f4-bb70-4f65-a5d4-46108c9e6976" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/d939d980-a6a8-49d2-ad3f-d73ddea99cef" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/d70e06f4-bb70-4f65-a5d4-46108c9e6976" /></td>
   </tr>
 </table>
 
@@ -83,16 +83,16 @@ SH Fixed Edition lets you choose between 3 different blending styles: Original/U
     <th>Windows</th>
   </tr>
   <tr>
-    <td align="center"><img width="427" height="320" src="https://github.com/user-attachments/assets/9600d752-f15b-4022-9c45-399fe0d92d9d" /></td>
-    <td align="center"><img width="427" height="320" src="https://github.com/user-attachments/assets/685bfcf7-ac45-44db-a0dd-3ac7ca89c7f8" /></td>
+    <td align="center"><img width="427" height="auto" src="https://github.com/user-attachments/assets/9600d752-f15b-4022-9c45-399fe0d92d9d" /></td>
+    <td align="center"><img width="427" height="auto" src="https://github.com/user-attachments/assets/685bfcf7-ac45-44db-a0dd-3ac7ca89c7f8" /></td>
   </tr>
   <tr>
     <th>SH:FE (Console Style)</th>
     <th>SH:FE (SA2 Style)</th>
   </tr>
   <tr>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/9009411b-4f0d-4e26-a692-4f130e4e86f9" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/ed4b8f1c-651d-4c88-b5c1-9bf2aae67c8f" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/9009411b-4f0d-4e26-a692-4f130e4e86f9" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/ed4b8f1c-651d-4c88-b5c1-9bf2aae67c8f" /></td>
   </tr>
 </table>
 
@@ -106,8 +106,8 @@ Flickering animation present in GC/XB ports that is missing on PC.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4fc118c2-d3d7-461a-bbcf-be33d5af2700" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/4c3e1e2d-31f9-47a5-816a-1f6d0a4c1aea" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/4fc118c2-d3d7-461a-bbcf-be33d5af2700" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/4c3e1e2d-31f9-47a5-816a-1f6d0a4c1aea" /></td>
   </tr>
 </table>
 
@@ -121,8 +121,8 @@ Leadership Crown Texture is missing from the 2P Bobsled Race HUD.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/dc7693fc-5dfe-4c9a-90d4-47856a5a9000" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5be476b0-9d5b-429e-a560-93f824eaeb07" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/dc7693fc-5dfe-4c9a-90d4-47856a5a9000" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/5be476b0-9d5b-429e-a560-93f824eaeb07" /></td>
   </tr>
 </table>
 
@@ -141,8 +141,8 @@ Disabling the "Indirect Shaders" option will make use of texture animation (simi
     <td align="center">Texture Pattern Animation</td>
   </tr>
   <tr>
-    <td align="center"><img width="507" height="285" src="https://github.com/user-attachments/assets/e4a2d4f0-722e-43bb-a4fe-d7c7e71bd151" /></td>
-    <td align="center"><img width="507" height="285" src="https://github.com/user-attachments/assets/9ee6abf6-bfb2-4d15-a5b7-2fce3c37ea48" /></td>
+    <td align="center"><img width="507" height="auto" src="https://github.com/user-attachments/assets/e4a2d4f0-722e-43bb-a4fe-d7c7e71bd151" /></td>
+    <td align="center"><img width="507" height="auto" src="https://github.com/user-attachments/assets/9ee6abf6-bfb2-4d15-a5b7-2fce3c37ea48" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><b>Mystic Mansion</b></td>
@@ -152,8 +152,8 @@ Disabling the "Indirect Shaders" option will make use of texture animation (simi
     <td align="center">Texture Pattern Animation</td>
   </tr>
   <tr>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/bef100dd-e61d-4420-8715-881ace58ffdf" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/a803fa82-e69b-4a0b-8016-bc07e1d799b1" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/bef100dd-e61d-4420-8715-881ace58ffdf" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/a803fa82-e69b-4a0b-8016-bc07e1d799b1" /></td>
   </tr>
 </table>
 
@@ -167,8 +167,8 @@ The game does not scan for the high quality object archive for the lava indirect
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/7d3fbe28-ef1e-4c4b-99f2-730432dc397b" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/31968456-4a9a-4285-bcd7-fe10572c4688" /></td>
   </tr>
 </table>
 
@@ -192,8 +192,8 @@ Fading light arrow animations are missing. (yet does not affect Egg Fleet's UFO*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/6832e5d5-b2a1-47f1-9ade-ee067faf1e90" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5bce82d3-7305-4792-8498-74af850e678a" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/6832e5d5-b2a1-47f1-9ade-ee067faf1e90" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/5bce82d3-7305-4792-8498-74af850e678a" /></td>
   </tr>
 </table>
 
@@ -207,12 +207,12 @@ Similar Effect that can be found on the GameCube port.
     <th>Windows (vanilla)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a64838df-6724-4542-afb4-b5df21e80773" /></td>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a2cd3041-6f9b-429b-95f2-c6ba4124374c" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/a64838df-6724-4542-afb4-b5df21e80773" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/a2cd3041-6f9b-429b-95f2-c6ba4124374c" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/cf68eaff-415a-4c36-b04c-97de356e6459" /></td>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/85ee08de-f866-48ac-9914-25d1371bce19" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/cf68eaff-415a-4c36-b04c-97de356e6459" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/85ee08de-f866-48ac-9914-25d1371bce19" /></td>
   </tr>
 </table>
 
@@ -227,8 +227,8 @@ Explosion particles are missing when defeating a boss (Egg Hawk and Egg Albatros
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/be3473fb-6dfb-43f2-947d-f7768a84909f" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/a65ac43f-b0e2-40d2-9dfb-b6b0c79cab49" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/be3473fb-6dfb-43f2-947d-f7768a84909f" /></td>
   </tr>
 </table>
 
@@ -243,7 +243,7 @@ Kell is a God.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/3a5e09a5-0280-489e-b39c-4ab55b0285f8" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/3a5e09a5-0280-489e-b39c-4ab55b0285f8" /></td>
     <td align ="center">Straight up kills the game after pressing the Close<br>button on the window, or pressing 'Alt+F4'</td>
   </tr>
 </table>
