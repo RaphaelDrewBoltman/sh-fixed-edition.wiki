@@ -8,12 +8,12 @@ Text edited to a proper, more complete and less vague English (English only).
     <th>Windows (SH:FE) [res. at 853x640]</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/01b75be2-af91-43c2-a9fd-7d2b267fa845" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/5d526602-5788-466c-a377-8a1862680b7a" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/01b75be2-af91-43c2-a9fd-7d2b267fa845" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/5d526602-5788-466c-a377-8a1862680b7a" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/f53b25d2-e6f3-48f9-b64d-9333b01268df" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/2e7349d7-f54c-48ab-894c-6604b64e8a18" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/f53b25d2-e6f3-48f9-b64d-9333b01268df" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/2e7349d7-f54c-48ab-894c-6604b64e8a18" /></td>
   </tr>
 </table>
 
@@ -29,19 +29,19 @@ Object models pulled from the GameCube and XBOX ports to the Windows port.
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/441a15d8-5576-4ce3-8f22-b017343f0790" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/75958624-bb64-4e29-af58-3af2a8185bbd" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/441a15d8-5576-4ce3-8f22-b017343f0790" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/75958624-bb64-4e29-af58-3af2a8185bbd" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/082baec6-5c95-47fc-9e49-e193e441e10b" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/ed146152-d36b-4f23-841c-56f0f591061b" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/082baec6-5c95-47fc-9e49-e193e441e10b" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/ed146152-d36b-4f23-841c-56f0f591061b" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center">In darker stages</td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/23df96cf-cf6d-4b72-967a-0c18f1eb299f" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/e66206c1-f9d1-441a-89c7-f57f2b7b64eb" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/23df96cf-cf6d-4b72-967a-0c18f1eb299f" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/e66206c1-f9d1-441a-89c7-f57f2b7b64eb" /></td>
   </tr>
 </table>
 
@@ -57,8 +57,8 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/03d22cc4-4373-4059-862b-ef78714d29e3" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/77431dd5-75c0-4764-b1ef-ca701c75391e" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/03d22cc4-4373-4059-862b-ef78714d29e3" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/77431dd5-75c0-4764-b1ef-ca701c75391e" /></td>
   </tr>
 </table>
 <ul>
@@ -72,8 +72,8 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/882bc941-5771-40ff-b2a7-f7966d2d9e09" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/f91c2b81-f63d-43c6-a65d-873c536cc732" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/882bc941-5771-40ff-b2a7-f7966d2d9e09" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/f91c2b81-f63d-43c6-a65d-873c536cc732" /></td>
   </tr>
 </table>
 <ul>
@@ -87,8 +87,8 @@ Examples: Multiplayer's Frog Forest Objects, Bullet Station Rail Change Switches
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/cd0de268-d4d0-40e0-8c49-ce1f3d34daca" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/70fa5db7-22c0-459e-9c18-f356a452772a" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/cd0de268-d4d0-40e0-8c49-ce1f3d34daca" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/70fa5db7-22c0-459e-9c18-f356a452772a" /></td>
   </tr>
 </table>
 <ul>
@@ -108,8 +108,8 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/e99b7698-ebe7-4ffe-9e09-bb09ccf9b308" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/6b58997f-16c1-4feb-88a0-95fd3d2d1adc" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/e99b7698-ebe7-4ffe-9e09-bb09ccf9b308" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/6b58997f-16c1-4feb-88a0-95fd3d2d1adc" /></td>
   </tr>
 </table>
 <ul>
@@ -123,8 +123,8 @@ Most noticeable: Espio Shuriken effect, Grand Metropolis windows and Ocean Palac
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c9a90fbb-01ce-454d-bd7c-ec59b53a8229" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/9b1a2ee5-2679-4afd-964c-c6418f847ac6" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/c9a90fbb-01ce-454d-bd7c-ec59b53a8229" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/9b1a2ee5-2679-4afd-964c-c6418f847ac6" /></td>
   </tr>
 </table>
 <ul>
@@ -143,8 +143,8 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d473f96c-5d17-465a-bfa1-110efd5d0ad6" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/46f8d3e5-aa7d-41be-8aec-5992983aa1fa" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/d473f96c-5d17-465a-bfa1-110efd5d0ad6" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/46f8d3e5-aa7d-41be-8aec-5992983aa1fa" /></td>
   </tr>
 </table>
 <ul>
@@ -158,12 +158,12 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/d78c9e6a-5e3c-4f0e-bfc8-4bb6dd5f4fbe" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/544c9535-1d94-4e98-b7ec-dcd0937745aa" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/d78c9e6a-5e3c-4f0e-bfc8-4bb6dd5f4fbe" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/544c9535-1d94-4e98-b7ec-dcd0937745aa" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/6/69/SonicHeroes-S03_tikan2-Windows.png" /></td>
-    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/2/2d/SonicHeroes-S03_tikan2-XboxPS2.png" /></td>
+    <td align="center"><img width="128" height="auto" src="https://tcrf.net/images/6/69/SonicHeroes-S03_tikan2-Windows.png" /></td>
+    <td align="center"><img width="128" height="auto" src="https://tcrf.net/images/2/2d/SonicHeroes-S03_tikan2-XboxPS2.png" /></td>
   </tr>
 </table>
 <ul>
@@ -177,8 +177,8 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/abce1656-0c4d-425f-9d03-7ded86ce8547" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/967ada46-2b89-47ec-8851-c04fb0f283a8" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/abce1656-0c4d-425f-9d03-7ded86ce8547" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/967ada46-2b89-47ec-8851-c04fb0f283a8" /></td>
   </tr>
 </table>
 <ul>
@@ -192,12 +192,12 @@ Mystic Mansion indirect texture, Final Fortress/Metal Overlord HQ skyboxes, smoo
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/a8471870-38f0-403b-a003-4ea5bed0b376" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/b9fd2e22-2e8f-4699-b531-97ff70fee2c7" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/a8471870-38f0-403b-a003-4ea5bed0b376" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/b9fd2e22-2e8f-4699-b531-97ff70fee2c7" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/0b5ef8c5-ffdf-4221-96ff-5596331eca5b" /></td>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/5f0adfb1-81c6-4e14-9e1f-52351210718a" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/0b5ef8c5-ffdf-4221-96ff-5596331eca5b" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/5f0adfb1-81c6-4e14-9e1f-52351210718a" /></td>
   </tr>
 </table>
 <ul>
@@ -216,24 +216,24 @@ A selected amount of textures from the game were adjusted and improved, porting 
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/d770b40d-ab52-4fb9-b49c-9bb6ad74b5f6" />
-    <td align="center"><img width="64" height="64" alt="image" src="https://github.com/user-attachments/assets/157c0ce6-2728-4f23-ac78-4a7eb1006fe8" />
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/d770b40d-ab52-4fb9-b49c-9bb6ad74b5f6" />
+    <td align="center"><img width="64" height="auto" alt="image" src="https://github.com/user-attachments/assets/157c0ce6-2728-4f23-ac78-4a7eb1006fe8" />
   </tr>
   <tr>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/ac20527c-8b62-4f18-9b19-051208dc7957" /></td>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/653056bb-e2e8-44ea-8ccc-f3260825e2eb" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/ac20527c-8b62-4f18-9b19-051208dc7957" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/653056bb-e2e8-44ea-8ccc-f3260825e2eb" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/f3349b7b-f209-45f6-9eba-b8227f3dcb7b" /></td>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/3bd95fd2-aecb-4fe2-88a9-306f3ac7969a" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/f3349b7b-f209-45f6-9eba-b8227f3dcb7b" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/3bd95fd2-aecb-4fe2-88a9-306f3ac7969a" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/adffeb30-857e-4ecc-8cfc-75f16c4fd1d4" /></td>
-    <td align="center"><img width="64" height="64" src="https://github.com/user-attachments/assets/7da4a1b1-c0ea-4dbf-9468-cbac8a4b529e" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/adffeb30-857e-4ecc-8cfc-75f16c4fd1d4" /></td>
+    <td align="center"><img width="64" height="auto" src="https://github.com/user-attachments/assets/7da4a1b1-c0ea-4dbf-9468-cbac8a4b529e" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="128" height="128" src="https://github.com/user-attachments/assets/c2c1fb0a-20b1-42e6-928d-55ed2b14bdc8" /></td>
-    <td align="center"><img width="256" height="256" src="https://github.com/user-attachments/assets/637626fe-8060-4a91-9ca0-2aca666ff196" /></td>
+    <td align="center"><img width="128" height="auto" src="https://github.com/user-attachments/assets/c2c1fb0a-20b1-42e6-928d-55ed2b14bdc8" /></td>
+    <td align="center"><img width="256" height="auto" src="https://github.com/user-attachments/assets/637626fe-8060-4a91-9ca0-2aca666ff196" /></td>
   </tr>
 </table>
 
@@ -252,8 +252,8 @@ Compared to her CGI model, her gloves show a different color than what her in-ga
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/64f37916-8e8f-4e19-b289-0c491214ba4f" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/8f8f4282-f659-4d04-9d18-2828fd96b55a" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/64f37916-8e8f-4e19-b289-0c491214ba4f" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/8f8f4282-f659-4d04-9d18-2828fd96b55a" /></td>
   </tr>
 </table>
 <table>
@@ -261,8 +261,8 @@ Compared to her CGI model, her gloves show a different color than what her in-ga
     <td colspan="2" align="center"><i>CGI References</i></td>
   </tr>
   <tr>
-    <td><img width="240" height="240" src="https://github.com/user-attachments/assets/5748d95d-a157-435c-9afc-d85bb5e99912" /></td>
-    <td><img width="240" height="240" src="https://github.com/user-attachments/assets/c24a40c1-2229-4423-b0cd-5ed083de3c3f" /></td>
+    <td><img width="240" height="auto" src="https://github.com/user-attachments/assets/5748d95d-a157-435c-9afc-d85bb5e99912" /></td>
+    <td><img width="240" height="auto" src="https://github.com/user-attachments/assets/c24a40c1-2229-4423-b0cd-5ed083de3c3f" /></td>
   </tr>
 </table>
 
@@ -276,8 +276,8 @@ Brings the model from the PlayStation 2 port and textures from the GameCube port
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c673c75d-aec0-417d-9ab6-a63df80600b7" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/4e5b41b9-36da-45a0-a483-2ccec79f75a4" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/c673c75d-aec0-417d-9ab6-a63df80600b7" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/4e5b41b9-36da-45a0-a483-2ccec79f75a4" /></td>
   </tr>
 </table>
 <ul>
@@ -295,15 +295,15 @@ Brings the model from GC, whereas the PC port contained broken vertices of her e
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/2fe4e4df-dcd2-4b64-8c76-ee385d17a371" /></td>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/f9797ce9-7719-484d-b723-6e4cb56909dd" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/2fe4e4df-dcd2-4b64-8c76-ee385d17a371" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/f9797ce9-7719-484d-b723-6e4cb56909dd" /></td>
   </tr>
   <tr>
     <td colspan="2" align="center"><i>(Front-face Culling view, to show the said broken vertices)</i></td>
   </tr>
   <tr>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/5b98fb78-de3b-414e-ac50-7c8b1b10c75d" /></td>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/22cba630-b0ea-4a25-b64b-dd86934e491c" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/5b98fb78-de3b-414e-ac50-7c8b1b10c75d" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/22cba630-b0ea-4a25-b64b-dd86934e491c" /></td>
   </tr>
 </table>
 <ul>
@@ -320,8 +320,8 @@ Brings the model from GC, as his PC model had his eyes outside of his head, cons
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/9f3bfdaf-01bb-407f-ab4a-4578e8f42db7" /></td>
-    <td><img width="300" height="300" src="https://github.com/user-attachments/assets/1c8e56cb-75bb-412e-b583-d78a7ed0a5ea" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/9f3bfdaf-01bb-407f-ab4a-4578e8f42db7" /></td>
+    <td><img width="300" height="auto" src="https://github.com/user-attachments/assets/1c8e56cb-75bb-412e-b583-d78a7ed0a5ea" /></td>
   </tr>
 </table>
 
@@ -335,12 +335,12 @@ Brings the textures from the 'advertise' file to the in-game/playmodel texture.*
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/c946a4a9-ac3f-4931-bcb5-5894099e5dce" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/05d7d462-9f7c-43fb-9052-6b764d46c6a1" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/c946a4a9-ac3f-4931-bcb5-5894099e5dce" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/05d7d462-9f7c-43fb-9052-6b764d46c6a1" /></td>
   </tr>
   <tr>
-    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/1/1d/SonicHeroes_BigTextureWindows.png" /></td>
-    <td align="center"><img width="128" height="128" src="https://tcrf.net/images/4/40/SonicHeroes_BigTextureConsoles.png" /></td>
+    <td align="center"><img width="128" height="auto" src="https://tcrf.net/images/1/1d/SonicHeroes_BigTextureWindows.png" /></td>
+    <td align="center"><img width="128" height="auto" src="https://tcrf.net/images/4/40/SonicHeroes_BigTextureConsoles.png" /></td>
   </tr>
 </table>
 <ul>
@@ -359,16 +359,16 @@ Team Super doesn't touch on each when doing their winning pose (fist bump and a 
     <th>Windows (SH:FE)</th>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4b10ee19-d206-4f95-bf0e-78f881e29fc6" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/b8288cce-e6cb-4df3-baf1-3bfe2c3c231c" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/4b10ee19-d206-4f95-bf0e-78f881e29fc6" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/b8288cce-e6cb-4df3-baf1-3bfe2c3c231c" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/0bac3571-f5f0-460e-9b82-efa7089ce27c" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/1bcda3d0-6c8b-477d-9c4c-b47a3a4026e3" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/0bac3571-f5f0-460e-9b82-efa7089ce27c" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/1bcda3d0-6c8b-477d-9c4c-b47a3a4026e3" /></td>
   </tr>
   <tr>
-    <td><img width="380" height="285" src="https://github.com/user-attachments/assets/4cf10861-d078-416c-96e3-5b9330657d76" /></td>
-    <td><img width="507" height="285" src="https://github.com/user-attachments/assets/c76efc5d-d554-4c30-b735-d10d5eef8e7e" /></td>
+    <td><img width="380" height="auto" src="https://github.com/user-attachments/assets/4cf10861-d078-416c-96e3-5b9330657d76" /></td>
+    <td><img width="507" height="auto" src="https://github.com/user-attachments/assets/c76efc5d-d554-4c30-b735-d10d5eef8e7e" /></td>
   </tr>
 </table>
 <ul>
